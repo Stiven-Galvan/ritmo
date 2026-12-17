@@ -1,0 +1,45 @@
+body{background:#f5f7f4}
+header{box-shadow:0 2px 16px #1c473606}
+nav{gap:4px}
+.hero{box-shadow:0 5px 16px #335f4b09}
+.hero p{max-width:48%}
+.panel,.row{box-shadow:0 3px 8px #213f3104}
+.row{transition:transform .16s,border-color .16s}
+.row:hover{transform:translateY(-2px)}
+dialog{width:min(680px,95%);padding:30px;box-shadow:0 16px 75px #07241b30}
+dialog::backdrop{backdrop-filter:blur(4px)}
+dialog>.between:first-child{position:sticky;top:-30px;background:white;padding:10px 0;border-bottom:1px solid #edf2ee;z-index:2}
+.challenge{background:#fff4d8;border-radius:18px;padding:20px;margin:20px 0}
+.challenge h3,.delivery h2,.topic h3{margin:9px 0}
+.challenge button{background:white;padding:10px 26px}
+.challenge .flex{margin:14px 0}
+.challenge p{margin-bottom:0}
+.delivery label{display:block;margin-top:12px}
+.delivery input[type=checkbox]{accent-color:#177659;width:auto;margin:0 10px 0 0}
+.labstats,.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:22px 0}
+.labstats>div{padding:20px;border-radius:17px;background:#dcefe6}
+.labstats>div:nth-child(2){background:#e2ecfb}
+.labstats>div:last-child{background:#ffedc7}
+.labstats b{display:block;font-size:27px}
+.filters{display:flex;gap:12px;align-items:center}
+.filters select{height:46px;border-radius:12px;border:1px solid #d0dad4;color:inherit;background:white;padding:0 12px;font:inherit}
+.topic{text-align:left;display:flex;flex-direction:column;align-items:start;overflow-wrap:anywhere}
+.topic p{font-weight:400;font-size:14px;flex:1;margin-bottom:22px}
+.topic:hover{border-color:#579e88}
+.topic .tag{font-size:10px}
+.statsline{display:flex;align-items:center;gap:18px;margin:16px 0;color:#516f62;font-size:13px;flex-wrap:wrap}
+.statsline button{color:#115b46;padding:6px 0}
+#log .entry{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:850px){
+nav{gap:0}nav button{font-size:12px;padding:9px 5px}
+.topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+.filters{flex-wrap:wrap;gap:6px}.filters select{flex:1;font-size:13px;min-width:0}
+.labstats{gap:6px}.labstats>div{padding:12px}.labstats b{font-size:22px}.labstats small{font-size:11px}
+.hero p{max-width:63%}.statsline{gap:10px}
+}
+@media(max-width:550px){
+.topics{grid-template-columns:1fr}.hero svg{height:46%}.hero p{max-width:78%}
+dialog{padding:18px}dialog>.between:first-child{top:-18px}
+nav{overflow:auto}nav button{white-space:nowrap}
+.between h1{font-size:27px}.between .primary{font-size:12px;padding:10px}
+}
